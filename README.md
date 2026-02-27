@@ -2,9 +2,9 @@
 
 # Migrate From [Tenor](https://tenor.com/) to [KLIPY](https://klipy.com/) GIF API in 10 seconds.
 
-Hundreds of apps are already migrating from Tenor to KLIPY’s Free GIFs API, which delivers industry-leading share and engagement rates, validated by top platforms like Baidu and KiKa.
+Hundreds of apps are already migrating from Tenor to KLIPY’s GIFs API, which delivers industry-leading share and engagement rates, validated by top platforms like Baidu and KiKa.
 
-Our migration path is a 10-second drop-in replacement of Tenor GIFs. Simply swap the API endpoint, plug in your free KLIPY API key, and your GIF experience continues seamlessly.✨ 
+Our migration path is a 10-second drop-in replacement of Tenor GIFs. Simply swap the API endpoint, plug in your KLIPY API key, and your GIF experience continues seamlessly.✨ 
 
 ## Why KLIPY?
 
@@ -33,7 +33,7 @@ This is the core change. The rest works out of the box.
 Integrate [KLIPY Brand Attributions](https://drive.google.com/drive/u/3/folders/1ix5_5221kgbJHPqhCxwPsqHlHexhQP2w) within your search bar and content area.
 
 ### Step 4: Request Production Access
-Once the above steps are complete, request free production access via the Partner Panel.
+Once the above steps are complete, request production access via the Partner Panel.
 
 ## Optional: Monetize Your GIF and Sticker Tab. 
 
