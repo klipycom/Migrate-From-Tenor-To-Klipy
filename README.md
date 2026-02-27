@@ -37,7 +37,7 @@ Once the above steps are complete, request free production access via the Partne
 
 ## Optional: Monetize Your GIF and Sticker Tab. 
 
-Unlike other GIF and Sticker API providers, KLIPY's API is free, and it provides an out-of-the-box solution to generate revenue. You can integrate our features and display non-intrusive ads within your GIF, Sticker, or other content tabs.
+Unlike other GIF and Sticker API providers, KLIPY's API offers users an out-of-the-box solution to generate revenue. You can integrate our features and display non-intrusive ads within your GIF, Sticker, or other content tabs.
 
 ## Need Support?
 
