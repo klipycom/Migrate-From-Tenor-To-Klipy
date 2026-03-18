@@ -43,5 +43,6 @@ Unlike other GIF and Sticker API providers, KLIPY's API offers users an out-of-t
 
 If you run into any issues during migration or optimization, the KLIPY team is ready to assist:
 
-* **Email:** support@klipy.com
-* **Live Chat:** Directly inside the Partner Panel.
+- [KLIPY Support Center](https://klipy.com/support)
+- [Reddit Community](https://www.reddit.com/r/klipycom/)
+- [Discord Server](https://discord.com/invite/79bEwhumU3)
