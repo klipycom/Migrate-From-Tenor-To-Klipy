@@ -16,8 +16,7 @@ KLIPY is a top-tier GIF API provider engineered for both high performance and mo
 
 ## 🛠️ The 10-Second Migration
 
-Replace your Tenor integration with KLIPY by following these four quick steps.
-
+Replace your integration by following these four quick steps, or check out the full [Tenor to KLIPY API migration guide](https://docs.klipy.com/migrate-from-tenor).
 ### Step 1: Generate Your API Key
 1.  Sign up at [partner.klipy.com](https://partner.klipy.com).
 2.  Navigate to the [API Keys](https://partner.klipy.com/api-keys) page.
